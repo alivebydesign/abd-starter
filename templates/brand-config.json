@@ -1,0 +1,57 @@
+{
+  "_comment": "Brand config template for ABD Starter. Copy to brand-config.json and fill in your values.",
+  "brand": {
+    "name": "Your Publication Name",
+    "tagline": "Your tagline here",
+    "substack_url": "https://yourpub.substack.com",
+    "instagram_handle": "@yourhandle",
+    "x_handle": "@yourhandle",
+    "youtube_channel": "https://youtube.com/@yourchannel"
+  },
+  "voice": {
+    "adjectives": ["warm", "grounded", "honest", "direct", "alive"],
+    "register": "Personal, philosophical, first-person. Not corporate. Not self-help.",
+    "forbidden_words": ["leverage", "optimize", "scale", "synergy", "deep dive", "game-changer", "pipeline", "framework"],
+    "reading_level": "Grade 8. If a sentence needs rereading, rewrite it."
+  },
+  "content_pillars": [
+    {
+      "id": "build",
+      "name": "Build",
+      "description": "The craft of making things with intention",
+      "weight": 0.5
+    },
+    {
+      "id": "life",
+      "name": "Life",
+      "description": "What the practice of creating reveals about living",
+      "weight": 0.3
+    },
+    {
+      "id": "community",
+      "name": "Community",
+      "description": "The ecosystem around the work",
+      "weight": 0.2
+    }
+  ],
+  "colors": {
+    "primary": "#C4622D",
+    "secondary": "#D4A355",
+    "dark": "#3D2B1F",
+    "light": "#E8D5B7",
+    "accent": "#2C3325"
+  },
+  "typography": {
+    "headline_font": "Playfair Display",
+    "body_font": "DM Sans Light",
+    "quote_font": "Cormorant Garamond Italic",
+    "label_font": "Space Grotesk"
+  },
+  "diary": {
+    "target_length_words": "400-700",
+    "publish_time": "06:00",
+    "publish_timezone": "America/Los_Angeles",
+    "echoes_count": 3,
+    "model": "claude-sonnet-4-5"
+  }
+}

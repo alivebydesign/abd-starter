@@ -1,0 +1,47 @@
+# Credentials — never commit these
+.env
+*.env.local
+credentials/
+
+# Personal diary entries — these are yours, not the template's
+diary-entry-*.md
+!examples/example-diary-entry.md
+
+# Queue with real content
+diary-queue.json
+!templates/diary-queue-schema.json
+
+# Brand config with personal values
+brand-config.json
+!templates/brand-config.json
+
+# Vector DB (rebuild with index_diary.py)
+.lancedb/
+
+# Platform versions (generated, not source)
+platform-versions/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+
+# Playwright
+.playwright-browsers/
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

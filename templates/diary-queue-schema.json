@@ -1,0 +1,24 @@
+{
+  "_comment": "Diary queue schema. One entry per diary post. Status: draft → written → published.",
+  "_schema_version": "1.0",
+  "entries": [
+    {
+      "_example": true,
+      "_comment": "Remove this example entry. Add your real entries.",
+      "id": "entry-001",
+      "entry_number": 1,
+      "date": "2026-01-01",
+      "title": "Day 1: The First Entry",
+      "pillar": "Build",
+      "status": "draft",
+      "file": "diary-entry-001.md",
+      "substack_url": null,
+      "published_at": null,
+      "hook": null,
+      "key_line": null,
+      "instagram_status": "pending",
+      "x_status": "pending",
+      "echoes": []
+    }
+  ]
+}
